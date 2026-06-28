@@ -1,0 +1,6 @@
+{
+  "name": "Booking Fotografer",
+  "description": "Sistem booking fotografer profesional untuk pernikahan (wedding), olahraga (sport), dan produk dengan kalender interaktif, simulasi pembayaran DP/pelunasan, galeri portofolio, ulasan klien, serta simulasi notifikasi otomatis WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
